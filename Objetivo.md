@@ -1,1 +1,0 @@
-El objetivo de este proyecto es meramente formativo.
