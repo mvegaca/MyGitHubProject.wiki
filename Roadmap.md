@@ -22,5 +22,6 @@ Novedades principales:
 ### 1.1 - 24 de Noviembre de 2018
 
 * Galería de imágenes
+* Página Master/Detail
 
 [Track progress](https://github.com/mvegaca/MyGitHubProject/issues?q=is%3Aopen+is%3Aissue+milestone%3A1.1)
